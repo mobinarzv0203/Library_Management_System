@@ -1,0 +1,15 @@
+{
+  "next_id": 2,
+  "books": [
+    {
+      "id": 1,
+      "title": "The Hobbit",
+      "author": "J. R. R. Tolkien",
+      "borrower": "Ali",
+      "loan_count": 2,
+      "queue": [
+        "Mina"
+      ]
+    }
+  ]
+}
